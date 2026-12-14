@@ -11,7 +11,7 @@ HERE = pathlib.Path(__file__).parent
 WHATSAPP = "5531972300830"
 WHATSAPP_FMT = "(31) 97230-0830"
 IG = "https://www.instagram.com/dra_luanadutra?igsh=MTZtMW9ueTcwZW1scQ=="
-SITE_URL = "https://www.SEU-DOMINIO.com.br/"      # troque pelo domínio real
+SITE_URL = "https://draluanadutra.com.br/"
 # Link de agenda: deixe vazio para usar o WhatsApp. Se houver agenda online
 # (Calendly, Google Agenda, sistema da clínica), cole a URL aqui.
 AGENDA_URL = ""
