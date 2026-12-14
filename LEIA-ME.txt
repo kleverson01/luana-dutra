@@ -1,0 +1,50 @@
+SITE DRA. LUANA DUTRA — GUIA RÁPIDO
+====================================
+
+1) VER NO COMPUTADOR
+   - Duplo clique em index.html (funciona direto), ou
+   - Terminal na pasta:  python3 iniciar-servidor.py   -> abre http://localhost:8000
+
+2) O QUE PREENCHER ANTES DE PUBLICAR (procure por estes textos)
+   - www.SEU-DOMINIO.com.br    -> domínio real (canonical, schema, sitemap, robots)
+   - Endereços das 5 unidades  -> hoje o site diz "confirmado no agendamento"
+   - Link de agenda            -> em build.py, AGENDA_URL (vazio = usa o WhatsApp)
+
+3) GOOGLE ADS (no <script> final do index.html, bloco CONFIG)
+   Opção recomendada: gtmId: 'GTM-XXXXXXX' e configurar tudo no Tag Manager.
+   Sem GTM: ga4Id: 'G-XXXXXXXXXX', adsId: 'AW-XXXXXXXXX', adsConversionLabel: '...'.
+   Eventos enviados (use como conversões): agendar_click, whatsapp_click,
+   generate_lead (formulário), instagram_click, case_tab.
+   Consent Mode v2 já configurado: nada é gravado até o visitante aceitar o aviso de cookies.
+
+4) LANDING PAGES POR ANÚNCIO (sem criar páginas novas)
+   Use a URL final do anúncio com ?p=...  Troca o título e já seleciona o interesse no formulário:
+     ?p=labios  ?p=mandibula  ?p=botox  ?p=nariz  ?p=clareamento  ?p=gengivoplastia  ?p=flacidez
+   Exemplo: https://SEU-DOMINIO/?p=botox
+   Modelo de URL com parâmetros de campanha (modelo de acompanhamento no Google Ads):
+     {lpurl}?p=botox&utm_source=google&utm_medium=cpc&utm_campaign={campaignid}&utm_term={keyword}
+   A origem da campanha vai junto na mensagem do WhatsApp, como "(ref: google/campanha/termo)".
+
+5) FOTOS REAIS DE PACIENTES (automático)
+   Coloque os .jpg na pasta img/casos/ com os nomes descritos em img/casos/LEIA-ME.txt
+   (ex.: boca-antes.jpg + boca-depois.jpg). O site detecta sozinho, troca a ilustração
+   pela foto e muda o selo para "Caso real · imagem autorizada".
+   Só publique com autorização ESCRITA da paciente (CFO + LGPD).
+   Enquanto forem ilustrações, o selo "Ilustração · caso fictício" permanece.
+
+5b) FUNDO 3D E SEÇÃO DE ATUAÇÃO
+   - O fundo 3D usa a foto da doutora trabalhando (arquivo bg_small.b64, embutido no build).
+     Ajuste a intensidade em .bg-plane (opacity) e .bg-shade no template.html.
+   - A seção "Atuação" lista 12 serviços de cirurgiã-dentista. CONFIRME quais ela realmente
+     oferece e apague os demais (blocos .skill no template.html).
+
+6) HOSPEDAGEM E SEGURANÇA
+   - Netlify / Cloudflare Pages: o arquivo _headers já aplica HTTPS estrito, CSP, anti-clickjacking etc.
+   - Apache (Hostinger, Locaweb...): use o .htaccess (força HTTPS e aplica os mesmos cabeçalhos).
+   - Formulário: honeypot, tempo mínimo, limite de envios, validação e limpeza dos campos.
+     Nenhum dado é guardado em servidor: ele monta a mensagem e abre o WhatsApp.
+   - Revise a Política de Privacidade (politica-de-privacidade.html) com assessoria jurídica.
+
+7) REGERAR OS ARQUIVOS
+   Edite template.html / build.py e rode:  python3 build.py
+   (ou edite o index.html diretamente; o build é opcional).

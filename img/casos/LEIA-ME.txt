@@ -1,0 +1,22 @@
+FOTOS REAIS DOS CASOS (antes e depois)
+=======================================
+Coloque nesta pasta (img/casos/) as fotos, SEMPRE em .jpg, com estes nomes exatos.
+Quando o par antes+depois de um caso existir, o site troca a ilustração pela foto real sozinho.
+
+  Boca ................ boca-antes.jpg ........ boca-depois.jpg
+  Mandíbula ........... mandibula-antes.jpg ... mandibula-depois.jpg
+  Botox ............... botox-antes.jpg ....... botox-depois.jpg
+  Clareamento a laser . laser-antes.jpg ....... laser-depois.jpg
+  Clareamento caseiro . caseiro-antes.jpg ..... caseiro-depois.jpg
+  Gengivoplastia ...... gengivo-antes.jpg ..... gengivo-depois.jpg
+  Nariz ............... nariz-antes.jpg ....... nariz-depois.jpg
+
+Dicas:
+- Mesmo enquadramento, luz e distância nas duas fotos; proporção 4:3 (ex.: 1200 x 900 px).
+- Peso até ~300 KB cada (carrega rápido e ajuda no Google Ads).
+- Só publique com autorização ESCRITA da paciente (CFO e LGPD). O selo do site passa a dizer
+  "Caso real · imagem autorizada" automaticamente.
+
+CASOS JÁ INCLUÍDOS (recortados de um print, baixa resolução): boca, nariz, nariz2 e laser.
+Troque pelos arquivos originais (mesmos nomes) para ter nitidez. Se o clareamento for o caseiro,
+renomeie laser-*.jpg para caseiro-*.jpg. O caso "nariz2" é um extra (aba "Nariz · perfil 2").

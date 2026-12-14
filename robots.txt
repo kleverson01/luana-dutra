@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /iniciar-servidor.py
+Sitemap: https://www.SEU-DOMINIO.com.br/sitemap.xml
