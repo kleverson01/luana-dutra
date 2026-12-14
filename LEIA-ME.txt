@@ -6,7 +6,7 @@ SITE DRA. LUANA DUTRA — GUIA RÁPIDO
    - Terminal na pasta:  python3 iniciar-servidor.py   -> abre http://localhost:8000
 
 2) O QUE PREENCHER ANTES DE PUBLICAR (procure por estes textos)
-   - Domínio draluanadutra.com.br já configurado em build.py (SITE_URL)
+   - Domínio www.draluanadutra.com.br já configurado em build.py (SITE_URL)
    - Endereços das 5 unidades  -> hoje o site diz "confirmado no agendamento"
    - Link de agenda            -> em build.py, AGENDA_URL (vazio = usa o WhatsApp)
 
@@ -20,7 +20,7 @@ SITE DRA. LUANA DUTRA — GUIA RÁPIDO
 4) LANDING PAGES POR ANÚNCIO (sem criar páginas novas)
    Use a URL final do anúncio com ?p=...  Troca o título e já seleciona o interesse no formulário:
      ?p=labios  ?p=mandibula  ?p=botox  ?p=nariz  ?p=clareamento  ?p=gengivoplastia  ?p=flacidez
-   Exemplo: https://draluanadutra.com.br/?p=botox
+   Exemplo: https://www.draluanadutra.com.br/?p=botox
    Modelo de URL com parâmetros de campanha (modelo de acompanhamento no Google Ads):
      {lpurl}?p=botox&utm_source=google&utm_medium=cpc&utm_campaign={campaignid}&utm_term={keyword}
    A origem da campanha vai junto na mensagem do WhatsApp, como "(ref: google/campanha/termo)".
